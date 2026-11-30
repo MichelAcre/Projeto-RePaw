@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-fixed-dim": "#b4c5ff", "on-primary": "#ffffff", "error": "#ba1a1a", "surface-tint": "#0053db", "on-surface-variant": "#434655", "inverse-on-surface": "#eef0ff", "secondary-fixed-dim": "#ffb690", "on-tertiary-fixed": "#002109", "outline": "#737686", "on-tertiary-container": "#c7ffca", "background": "#faf8ff", "secondary-container": "#fd761a", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#005320", "on-primary-fixed": "#00174b", "error-container": "#ffdad6", "surface-bright": "#faf8ff", "tertiary-container": "#007f36", "secondary": "#9d4300", "surface-container": "#eaedff", "surface-container-high": "#e2e7ff", "on-background": "#131b2e", "on-error-container": "#93000a", "on-surface": "#131b2e", "tertiary-fixed-dim": "#62df7d", "on-primary-container": "eeefff", "surface-variant": "#dae2fd", "tertiary": "#006329", "outline-variant": "#c3c6d7", "on-secondary-fixed": "#341100", "primary-fixed": "#dbe1ff", "surface-dim": "#d2d9f4", "surface-container-lowest": "#ffffff", "on-secondary-container": "#5c2400", "on-secondary-fixed-variant": "#783200", "primary": "#004ac6", "inverse-primary": "#b4c5ff", "on-secondary": "#ffffff", "on-primary-fixed-variant": "#003ea8", "primary-container": "#2563eb", "tertiary-fixed": "#7ffc97", "inverse-surface": "#283044", "on-error": "#ffffff", "surface-container-highest": "#dae2fd", "surface": "#faf8ff", "secondary-fixed": "#ffdbca", "surface-container-low": "#f2f3ff" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "gutter": "1rem", "margin": "1rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "space-md": "1rem", "space-lg": "1.5rem", "space-xl": "2rem", "gutter-tablet": "1.25rem", "margin-tablet": "1.5rem", "gutter-desktop": "1.5rem", "margin-desktop": "2rem" }, fontFamily: { "label-sm": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"] }, fontSize: { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }] } } } };</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;font-family:"Plus Jakarta Sans",sans-serif;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-xs"><button aria-label="Voltar" class="w-11 h-11 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container active:scale-95 transition-all" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><h1 class="font-headline-sm text-headline-sm text-on-surface truncate text-center flex-1 px-space-xs">Painel De Moderação</h1><div class="flex items-center gap-space-xs -mr-1"><button aria-label="Segurança e Diretrizes" class="w-11 h-11 rounded-full flex items-center justify-center text-primary-container hover:bg-primary-fixed/30 active:scale-95 transition-all"><span class="material-symbols-outlined text-[22px]">verified_user</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-safe bg-surface"><div class="flex flex-col w-full">
+<div class="px-margin pt-space-md pb-space-lg flex flex-col gap-space-lg">
+<div class="bg-surface-container rounded-xl p-space-md shadow-sm relative overflow-hidden">
+<div class="flex items-center justify-between gap-space-xs mb-space-xs">
+<div class="flex items-center gap-1.5 bg-error-container text-on-error-container px-2.5 py-1 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-error animate-pulse"></span>
+<span class="font-label-sm text-label-sm">Acesso Administrativo</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm">Voluntários Verificados</span>
+</div>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Painel de Moderação RePaw</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Protegendo a comunidade com análise humana proporcional e sem pré-julgamentos.</p>
+</div>
+<div class="grid grid-cols-3 gap-2.5">
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-secondary-container">
+<span class="material-symbols-outlined text-[20px]">pending_actions</span>
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed px-1.5 py-0.5 rounded-full">Urgente</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">12</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Denúncias Pendentes</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-primary-container">
+<span class="material-symbols-outlined text-[20px]">manage_search</span>
+<span class="font-label-sm text-label-sm bg-primary-fixed text-on-primary-fixed px-1.5 py-0.5 rounded-full">Ativo</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">5</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Sob Análise Ativa</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-sm rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-tertiary">
+<span class="material-symbols-outlined text-[20px]">speed</span>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed px-1.5 py-0.5 rounded-full">SLA</span>
+</div>
+<div class="mt-2">
+<div class="font-headline-lg-mobile text-headline-lg-mobile text-tertiary">45<span class="text-label-md">m</span></div>
+<div class="font-label-sm text-label-sm text-on-surface-variant leading-tight">98.4% no Prazo</div>
+</div>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-1 -mx-margin px-margin scrollbar-none" id="filter-tabs">
+<button class="filter-chip whitespace-nowrap px-3.5 py-2 rounded-full font-label-md text-label-md bg-primary-container text-on-primary shadow-sm flex items-center gap-1.5 active:scale-95 transition-all" onclick="setActiveTab(this)">
+<span>Todas</span>
+<span class="bg-surface-container-lowest/20 px-1.5 py-0.2 rounded-full text-label-sm">17</span>
+</button>
+<button class="filter-chip whitespace-nowrap px-3.5 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface shadow-sm flex items-center gap-1.5 active:scale-95 transition-all" onclick="setActiveTab(this)">
+<span>Anúncios Suspeitos</span>
+<span class="bg-surface-container px-1.5 py-0.2 rounded-full text-label-sm">8</span>
+</button>
+<button class="filter-chip whitespace-nowrap px-3.5 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface shadow-sm flex items-center gap-1.5 active:scale-95 transition-all" onclick="setActiveTab(this)">
+<span>Comportamento &amp; Chat</span>
+<span class="bg-surface-container px-1.5 py-0.2 rounded-full text-label-sm">5</span>
+</button>
+<button class="filter-chip whitespace-nowrap px-3.5 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface shadow-sm flex items-center gap-1.5 active:scale-95 transition-all" onclick="setActiveTab(this)">
+<span>Verificação de Tutoria</span>
+<span class="bg-surface-container px-1.5 py-0.2 rounded-full text-label-sm">4</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-md">
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col">
+<div class="bg-error-container/30 px-space-md py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span class="font-label-sm text-label-sm text-error font-bold tracking-wide uppercase">Prioridade Crítica</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Protocolo #8492</span>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex gap-space-sm items-start">
+<img class="w-20 h-20 rounded-lg object-cover flex-shrink-0" data-alt="A small golden caramel puppy looking with sweet eyes into the camera, indoor lighting, warm tone, Brazilian community shelter setting, photographic clarity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGzbQ5KE5zkieLtbQyYPDydY7slBQ-fKoOhwOJpY9QF4xiwiluxU5EDt1qPqSajO8wk5_GNedDaBhtcgVHk3hZuLD-bVZBwbBb8Qzv687l-2IryWOn1qI28O6NlQGpvvsAdwq5_oF4Y4MDcPMmrDHD2N6zQa9EH3i7tQAvPhCzcFDHIhmUS2p4aBWKzEvR0v3YoXbmUmOvVo8TfCzwvUgH1rJqUaJOw7o4M_4gNg9g"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5 flex-wrap">
+<span class="bg-error-container text-on-error-container font-label-sm text-label-sm px-2 py-0.5 rounded-full">Possível Anúncio Falso</span>
+<span class="bg-surface-container text-on-surface font-label-sm text-label-sm px-2 py-0.5 rounded-full">Duplicidade</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate mt-1">Cãozinho 'Bidu' - Visto em Perdizes</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Criado há 2 horas por @marcos_resgates</p>
+</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg flex flex-col gap-1">
+<div class="flex items-center gap-1.5 text-error">
+<span class="material-symbols-outlined text-[16px]">report_problem</span>
+<span class="font-label-sm text-label-sm font-semibold">Motivo da Denúncia (Denunciante Anônimo)</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">"Foto retirada de anúncio de 2021 de outra cidade (Curitiba). Usuário solicitando PIX prévio via WhatsApp antes de entregar o animal."</p>
+</div>
+<div class="bg-secondary-fixed/40 p-2.5 rounded-lg flex items-center gap-2 text-on-secondary-fixed">
+<span class="material-symbols-outlined text-[18px] text-secondary">verified_user</span>
+<span class="font-body-sm text-body-sm">Similaridade de Imagem RePaw Vision: <strong class="font-semibold">94.8% compatível</strong> com arquivo antigo.</span>
+</div>
+<div class="pt-space-xs flex flex-col gap-2">
+<div class="grid grid-cols-2 gap-2">
+<button class="py-2.5 px-3 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-all" onclick="triggerAction('evidencias', 8492)">
+<span class="material-symbols-outlined text-[18px]">contact_mail</span>
+<span>Pedir Provas</span>
+</button>
+<button class="py-2.5 px-3 rounded-full bg-secondary-container text-on-secondary font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:scale-95 transition-all" onclick="triggerAction('ocultar', 8492)">
+<span class="material-symbols-outlined text-[18px]">visibility_off</span>
+<span>Ocultar Post</span>
+</button>
+</div>
+<button class="w-full py-2.5 px-4 rounded-full bg-surface text-tertiary font-label-md text-label-md flex items-center justify-center gap-1.5 hover:bg-surface-container active:scale-95 transition-all" onclick="triggerAction('aprovar', 8492)">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Aprovar como Legítimo</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col">
+<div class="bg-primary-container/10 px-space-md py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-primary">family_restroom</span>
+<span class="font-label-sm text-label-sm text-primary font-bold tracking-wide uppercase">Posse Legal &amp; Tutoria</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Protocolo #8475</span>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex gap-space-sm items-start">
+<img class="w-20 h-20 rounded-lg object-cover flex-shrink-0" data-alt="A grey European shorthair cat sitting on a bright windowsill with green eyes, calm posture, authentic home environment, Brazilian apartment interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGiOT3Mig91QNlYrMgKVe4CTgfT5vYU49G3h_6k_FbvOhdDflyi_nBT6Aw7e9bLMUaUq8AZkKl6AH4D_Sc0V5MFWKAIsdZrbdJrjvGvKsRyP5qYwECuDtS6WYL53x3EIHwRhSsl-rbgDsxohRL839FIEyZ454wjd7-NxTjfyRIzmizGGVcyYi2CNdGWKys-fyy0MGfH6laC0O8oMcbz_n2iLk6jD18l0ZrNLHjKCoN"/>
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full">Disputa Aberta</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded-full">Documentado</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface truncate mt-1">Gato Mimi (Cinza Rajado)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">2 usuários alegam ser tutores em Pinheiros</p>
+</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Evidências Anexadas pela Reclamante (Carla D.):</span>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex items-center gap-1.5 bg-surface-container-lowest p-2 rounded-lg">
+<span class="material-symbols-outlined text-[18px] text-tertiary">check_circle</span>
+<span class="font-label-sm text-label-sm truncate">Vacinação 2023.pdf</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-lowest p-2 rounded-lg">
+<span class="material-symbols-outlined text-[18px] text-tertiary">photo_library</span>
+<span class="font-label-sm text-label-sm truncate">Foto Filhote (3a atrás)</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-space-xs">
+<button class="py-2.5 px-3 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-all" onclick="triggerAction('solicitar_detalhes', 8475)">
+<span class="material-symbols-outlined text-[18px]">help</span>
+<span>Solicitar Info</span>
+</button>
+<button class="py-2.5 px-3 rounded-full bg-tertiary-container text-on-tertiary font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:scale-95 transition-all" onclick="triggerAction('validar_tutoria', 8475)">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>Validar Tutoria</span>
+</button>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col">
+<div class="bg-secondary-fixed/50 px-space-md py-2.5 flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">security</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold tracking-wide uppercase">Segurança no Chat</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Protocolo #8460</span>
+</div>
+<div class="p-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cobrança Indevida de Resgate</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Denunciado: Usuário ID 910243 (bloqueado preventivamente)</p>
+</div>
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[22px]">gavel</span>
+</div>
+</div>
+<div class="bg-surface-container p-3 rounded-lg flex flex-col gap-1.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Trecho Transcrito da Conversa:</span>
+<div class="bg-surface-container-lowest p-2.5 rounded font-body-sm text-body-sm italic text-on-surface">
+              "...só entrego o endereço exato do pitbull se fizer um adiantamento de 200 reais no PIX pra custear a gasolina..."
+            </div>
+<div class="flex items-center gap-1 text-error text-label-sm font-label-sm mt-1">
+<span class="material-symbols-outlined text-[14px]">warning</span>
+<span>Infração Grave: Artigo 4.2 dos Termos de Uso RePaw (Extorsão de Resgate)</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2 pt-space-xs">
+<button class="py-2.5 px-3 rounded-full bg-surface-container-high text-on-surface font-label-md text-label-md flex items-center justify-center gap-1 active:scale-95 transition-all" onclick="triggerAction('observacao', 8460)">
+<span class="material-symbols-outlined text-[18px]">remove_red_eye</span>
+<span>Observação</span>
+</button>
+<button class="py-2.5 px-3 rounded-full bg-error text-on-error font-label-md text-label-md flex items-center justify-center gap-1 shadow-sm active:scale-95 transition-all" onclick="triggerAction('suspender', 8460)">
+<span class="material-symbols-outlined text-[18px]">block</span>
+<span>Suspender Conta</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high/80 rounded-xl p-space-md flex gap-space-sm items-start shadow-sm mt-space-xs">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]">balance</span>
+</div>
+<div class="flex-1">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">Diretriz Ética de Moderação RePaw</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1 leading-relaxed">
+          A denúncia não constitui prova automática. Toda ação administrativa é proporcional, documentada e guiada pela presunção de boa-fé. O usuário afetado tem direito garantido a recurso e contestação em até 48 horas úteis.
+        </p>
+</div>
+</div>
+<div class="flex items-center justify-center gap-2 py-space-sm text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary">lock</span>
+<span>Sessão autenticada e criptografada ponta a ponta</span>
+</div>
+</div>
+</div>
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface px-4 py-2.5 rounded-full shadow-xl flex items-center gap-2 transition-all opacity-0 pointer-events-none z-50" id="toast">
+<span class="material-symbols-outlined text-tertiary-fixed text-[20px]">task_alt</span>
+<span class="font-label-md text-label-md" id="toast-text">Ação executada com sucesso</span>
+</div>
+<script>
+  function setActiveTab(el) {
+    document.querySelectorAll('.filter-chip').forEach(btn => {
+      btn.className = 'filter-chip whitespace-nowrap px-3.5 py-2 rounded-full font-label-md text-label-md bg-surface-container-high text-on-surface shadow-sm flex items-center gap-1.5 active:scale-95 transition-all';
+      const badge = btn.querySelector('span:last-child');
+      if (badge) badge.className = 'bg-surface-container px-1.5 py-0.2 rounded-full text-label-sm';
+    });
+    
+    el.className = 'filter-chip whitespace-nowrap px-3.5 py-2 rounded-full font-label-md text-label-md bg-primary-container text-on-primary shadow-sm flex items-center gap-1.5 active:scale-95 transition-all';
+    const activeBadge = el.querySelector('span:last-child');
+    if (activeBadge) activeBadge.className = 'bg-surface-container-lowest/20 px-1.5 py-0.2 rounded-full text-label-sm';
+  }
+
+  function triggerAction(actionType, protocol) {
+    const toast = document.getElementById('toast');
+    const toastText = document.getElementById('toast-text');
+    let message = 'Ação registrada no sistema.';
+
+    switch (actionType) {
+      case 'evidencias':
+        message = 'Notificação de pedido de provas enviada ao anunciante #' + protocol;
+        break;
+      case 'ocultar':
+        message = 'Anúncio #' + protocol + ' ocultado temporariamente';
+        break;
+      case 'aprovar':
+        message = 'Protocolo #' + protocol + ' arquivado: Anúncio validado como legítimo';
+        break;
+      case 'solicitar_detalhes':
+        message = 'Solicitação de documentos adicionais enviada';
+        break;
+      case 'validar_tutoria':
+        message = 'Tutoria validada para protocolo #' + protocol + '. Notificação emitida.';
+        break;
+      case 'observacao':
+        message = 'Usuário mantido sob observação com telemetria ativa';
+        break;
+      case 'suspender':
+        message = 'Conta suspensa com sucesso. Protocolo #' + protocol + ' concluído';
+        break;
+    }
+
+    toastText.innerText = message;
+    toast.classList.remove('opacity-0', 'pointer-events-none');
+    toast.classList.add('opacity-100');
+
+    setTimeout(() => {
+      toast.classList.remove('opacity-100');
+      toast.classList.add('opacity-0', 'pointer-events-none');
+    }, 3200);
+  }
+</script></main></body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "RePaw",
+  "description": "Rede solidária para localização e reencontro de animais perdidos e encontrados na sua região.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

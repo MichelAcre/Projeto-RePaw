@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom, 0px);}.pt-safe{padding-top:env(safe-area-inset-top, 0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}.material-symbols-outlined{font-variation-settings:'FILL' 0,'wght' 500,'GRAD' 0,'opsz' 24;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "primary-fixed-dim": "#b4c5ff", "primary-container": "#2563eb", "surface-container-lowest": "#ffffff", "surface-bright": "#faf8ff", "outline-variant": "#c3c6d7", "secondary": "#9d4300", "on-tertiary-fixed": "#002109", "primary": "#004ac6", "on-primary-fixed-variant": "#003ea8", "inverse-primary": "#b4c5ff", "on-primary-container": "#eeefff", "inverse-surface": "#283044", "surface-tint": "#0053db", "error": "#ba1a1a", "on-error": "#ffffff", "surface-container-low": "#f2f3ff", "on-background": "#131b2e", "on-secondary": "#ffffff", "on-secondary-fixed": "#341100", "on-tertiary": "#ffffff", "background": "#faf8ff", "on-secondary-container": "#5c2400", "primary-fixed": "#dbe1ff", "on-primary-fixed": "#00174b", "tertiary-container": "#007f36", "surface": "#faf8ff", "surface-container": "#eaedff", "on-secondary-fixed-variant": "#783200", "on-tertiary-container": "#c7ffca", "on-primary": "#ffffff", "outline": "#737686", "tertiary": "#006329", "tertiary-fixed-dim": "#62df7d", "on-surface": "#131b2e", "on-tertiary-fixed-variant": "#005320", "tertiary-fixed": "#7ffc97", "error-container": "#ffdad6", "surface-variant": "#dae2fd", "on-surface-variant": "#434655", "on-error-container": "#93000a", "inverse-on-surface": "#eef0ff", "surface-container-highest": "#dae2fd", "secondary-fixed": "#ffdbca", "secondary-container": "#fd761a", "surface-dim": "#d2d9f4", "surface-container-high": "#e2e7ff", "secondary-fixed-dim": "#ffb690" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "space-sm": "0.5rem", "gutter-desktop": "1.5rem", "space-lg": "1.5rem", "margin": "1rem", "margin-tablet": "1.5rem", "gutter": "1rem", "space-xl": "2rem", "margin-desktop": "2rem", "gutter-tablet": "1.25rem", "space-xs": "0.25rem", "space-md": "1rem" }, "fontFamily": { "headline-sm": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"] }, "fontSize": { "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }] } } } };</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-background font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_2px_12px_rgba(19,27,46,0.04)] pt-safe"><div class="h-16 px-space-md flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-xs min-w-0"><button aria-label="Voltar" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface hover:bg-surface-container active:scale-95 transition-all" onclick="history.back()"><span class="material-symbols-outlined !text-[22px]">arrow_back_ios_new</span></button><img alt="Logo RePaw" class="h-7 w-auto object-contain shrink-0 hidden sm:block" src="https://lh3.googleusercontent.com/aida/AEtjO1UKTZGil7tsK48vUwuW8x-Uw7iq1YPiVr0kH5TPRIKvGKIWyF9ehVt0-Gb3xK_V95b14MysHXzfKdVdVdHy5HFSCVKWiGC4xNgjYzGMqUYdtaUlfbpGNZMIBBQxgEWoMPqhbaPFjTfwoeC0jzVKmYM1krIuDlehPO1ZwniRL8gKp5aeW_iW7nDuV0OR9EfllfxWIghCUR0eKvKe0LHJ1UBVeDIae_svoIlU3NYhjAc9"/><h1 class="text-headline-sm font-headline-sm text-on-surface font-bold truncate">Anunciar Pet</h1></div><div class="flex items-center gap-space-xs shrink-0"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUXf9bwwzn4_9XYUV2nV68uJH4vuMJnA0yBxFYT06lz96FyN_bJve_pjVxe5T0nP-pxqwPpCNNrVQL2s8u9D_IRSfQyV9llma44wxFYHEcBCie0NRETjkATbji96lkBy1DQqfy3WAFcalV6C6OG2naqJYuc5xPkhGv_RQB6UsaVqdCcqiT1Ym_JF92CBHZvYfMuRLxlzumyofpnvSXqJvduP23Byeiyg-8Ik1Gw34B"/></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-background flex-1"><div class="flex flex-col w-full pb-8">
+<!-- Progress Tracker -->
+<div class="px-margin pt-space-md pb-space-sm bg-surface-container-lowest shadow-sm">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary text-on-primary font-label-md text-label-md">1</span>
+<span class="font-label-lg text-label-lg text-primary font-bold">Passo 1 de 3</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Identificação do Pet</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden flex">
+<div class="bg-primary h-full w-1/3 rounded-full transition-all duration-300"></div>
+</div>
+</div>
+<div class="px-margin flex flex-col gap-space-lg pt-space-lg">
+<!-- Header Message -->
+<div class="flex flex-col gap-space-xs">
+<div class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined !text-[16px] text-secondary">favorite</span>
+<span>Estamos aqui com você</span>
+</div>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight font-extrabold">
+        O que aconteceu com seu amigo de quatro patas?
+      </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Escolha a opção que melhor descreve o momento para acionarmos a rede certa no seu bairro.
+      </p>
+</div>
+<!-- Mode Selector Cards -->
+<div class="grid grid-cols-1 gap-space-md" id="typeSelectorGroup">
+<!-- Option 1: Lost -->
+<div class="cursor-pointer relative rounded-xl p-space-md transition-all duration-200 bg-surface-container-lowest shadow-md ring-2 ring-primary" id="optionLost" onclick="selectType('lost')">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-error-container text-on-error-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined !text-[28px]" style="font-variation-settings: 'FILL' 1;">pets</span>
+</div>
+<div class="w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0" id="checkLost">
+<span class="material-symbols-outlined !text-[18px]">check</span>
+</div>
+</div>
+<div class="mt-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Perdi meu animal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Meu bichinho fugiu ou sumiu de casa. Quero alertar quem está perto agora mesmo.
+          </p>
+</div>
+<div class="mt-space-sm inline-flex items-center gap-1 text-error font-label-sm text-label-sm font-semibold">
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+<span>Alerta prioritário no raio local</span>
+</div>
+</div>
+<!-- Option 2: Found -->
+<div class="cursor-pointer relative rounded-xl p-space-md transition-all duration-200 bg-surface-container-lowest shadow-sm opacity-90" id="optionFound" onclick="selectType('found')">
+<div class="flex items-start justify-between gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined !text-[28px]" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+</div>
+<div class="w-6 h-6 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center shrink-0 hidden" id="checkFound">
+<span class="material-symbols-outlined !text-[18px]">check</span>
+</div>
+</div>
+<div class="mt-space-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Encontrei um animal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+            Vi ou resgatei um pet sozinho na rua e quero achar o tutor dele o mais rápido possível.
+          </p>
+</div>
+</div>
+</div>
+<!-- Photos Upload Section -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Fotos do Animal</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Fotos nítidas aumentam em até 80% as chances de reconhecimento</p>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-1 rounded-full text-on-surface-variant">1 de 5</span>
+</div>
+<!-- Thumbnails & Add button -->
+<div class="grid grid-cols-3 gap-space-xs mt-space-xs">
+<!-- Main Highlight Photo -->
+<div class="relative col-span-2 aspect-[4/3] rounded-lg overflow-hidden shadow-sm bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close up photography of a cute brown and white dog looking attentively towards the camera with soft expressive eyes, warm natural daylight, detailed fur texture and collar visible, pet portrait style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxY_cP2HFQJt8NIz-VkfA4Quk5Zw6uch3FImlugI-uI_h8xqH-E3XYlyg4K6I0qJyJCaZymdq6VnOMTFXq9KK8cZFl85ifJwKsAiASYC-oHg-JKOxyDKwnckwAKHCY4IanQfiBirAqvfoqKmTdJMNp-CjItm9c6PNt2xXCXN-pfGwIx2ljhAkffGaJNdzvThbAH6WsDDxHA7BbBKwmnpqwdYepdXfLepk5PFJG-gSF"/>
+<span class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm shadow">Foto Principal</span>
+<button aria-label="Remover foto" class="absolute bottom-2 right-2 w-7 h-7 rounded-full bg-surface-container-lowest/80 backdrop-blur-sm text-error flex items-center justify-center shadow" type="button">
+<span class="material-symbols-outlined !text-[18px]">delete</span>
+</button>
+</div>
+<!-- Add More Slots -->
+<div class="flex flex-col gap-space-xs">
+<label class="flex-1 flex flex-col items-center justify-center rounded-lg bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer text-center p-2">
+<input accept="image/*" class="hidden" type="file"/>
+<span class="material-symbols-outlined text-primary !text-[24px]">add_a_photo</span>
+<span class="font-label-sm text-label-sm text-primary font-bold mt-1 leading-tight">+ Foto</span>
+</label>
+<div class="flex-1 rounded-lg bg-surface-container-low flex flex-col items-center justify-center text-outline-variant">
+<span class="material-symbols-outlined !text-[20px]">photo_camera_back</span>
+<span class="font-label-sm text-label-sm">Vazio</span>
+</div>
+</div>
+</div>
+<button class="mt-space-xs flex items-center justify-center gap-space-xs w-full py-2.5 rounded-full bg-surface-container-low text-primary font-label-md text-label-md font-bold hover:bg-surface-container transition-all" type="button">
+<span class="material-symbols-outlined !text-[20px]">add_circle</span>
+<span>Adicionar mais fotos (até 5)</span>
+</button>
+</div>
+<!-- Animal Core Details -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Características Principais</h4>
+<!-- Name Input -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-bold" for="petName">Nome do Pet</label>
+<div class="relative">
+<input class="w-full h-12 rounded-xl bg-surface-container-low px-space-md font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-primary" id="petName" placeholder="Ex: Thor (ou deixe em branco se não souber)" type="text"/>
+<span class="material-symbols-outlined absolute right-3 top-3 text-outline-variant !text-[22px]">badge</span>
+</div>
+</div>
+<!-- Species Pill Selector -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface font-bold">Espécie</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="species-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm transition-transform active:scale-95" onclick="selectSpecies(this)" type="button">
+<span class="material-symbols-outlined !text-[18px]">pets</span>
+<span>Cachorro</span>
+</button>
+<button class="species-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold transition-transform active:scale-95" onclick="selectSpecies(this)" type="button">
+<span class="material-symbols-outlined !text-[18px]">sound_detection_dog_barking</span>
+<span>Gato</span>
+</button>
+<button class="species-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold transition-transform active:scale-95" onclick="selectSpecies(this)" type="button">
+<span class="material-symbols-outlined !text-[18px]">cruelty_free</span>
+<span>Outro</span>
+</button>
+</div>
+</div>
+<!-- Size Pill Selector -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface font-bold">Porte Aproximado</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="size-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-surface-container-low text-on-surface text-center transition-all" onclick="selectSize(this)" type="button">
+<span class="font-label-md text-label-md font-bold">Pequeno</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Até 8kg</span>
+</button>
+<button class="size-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-primary text-on-primary text-center shadow-sm transition-all" onclick="selectSize(this)" type="button">
+<span class="font-label-md text-label-md font-bold">Médio</span>
+<span class="font-body-sm text-body-sm text-on-primary-container">8 a 20kg</span>
+</button>
+<button class="size-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-surface-container-low text-on-surface text-center transition-all" onclick="selectSize(this)" type="button">
+<span class="font-label-md text-label-md font-bold">Grande</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">+20kg</span>
+</button>
+</div>
+</div>
+<!-- Gender Pill Selector -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface font-bold">Sexo</label>
+<div class="grid grid-cols-3 gap-2">
+<button class="gender-btn py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm" onclick="selectGender(this)" type="button">Macho</button>
+<button class="gender-btn py-2 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold" onclick="selectGender(this)" type="button">Fêmea</button>
+<button class="gender-btn py-2 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold" onclick="selectGender(this)" type="button">Não sei</button>
+</div>
+</div>
+<!-- Distinctive Features -->
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-bold" for="petFeatures">Características Marcantes</label>
+<textarea class="w-full rounded-xl bg-surface-container-low p-space-md font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-primary resize-none" id="petFeatures" placeholder="Descreva cor dos pelos, manchas específicas, coleira, cicatrizes ou comportamento..." rows="3"></textarea>
+</div>
+</div>
+<!-- Location & Time Section -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary !text-[24px]">location_on</span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Onde e Quando foi visto?</h4>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-bold" for="locationInput">Ponto de Referência ou Bairro</label>
+<div class="relative">
+<input class="w-full h-12 rounded-xl bg-surface-container-low pl-10 pr-4 font-body-md text-body-md text-on-surface placeholder:text-outline-variant focus:outline-none focus:ring-2 focus:ring-primary" id="locationInput" type="text" value="Perdizes, próximo à Praça Benedito Calixto"/>
+<span class="material-symbols-outlined absolute left-3 top-3 text-secondary !text-[20px]">near_me</span>
+</div>
+</div>
+<button class="inline-flex items-center justify-center gap-2 py-2 px-3 rounded-full bg-surface-container text-primary font-label-md text-label-md font-bold self-start active:scale-95 transition-all" onclick="fillCurrentLocation()" type="button">
+<span class="material-symbols-outlined !text-[18px]">my_location</span>
+<span>Usar minha localização atual</span>
+</button>
+<!-- DateTime inputs -->
+<div class="grid grid-cols-2 gap-2">
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-bold" for="dateSeen">Data do Ocorrido</label>
+<input class="w-full h-11 rounded-xl bg-surface-container-low px-3 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="dateSeen" type="date" value="2024-05-18"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="font-label-md text-label-md text-on-surface font-bold" for="timeSeen">Horário Aproximado</label>
+<input class="w-full h-11 rounded-xl bg-surface-container-low px-3 font-body-md text-body-md text-on-surface focus:outline-none focus:ring-2 focus:ring-primary" id="timeSeen" type="time" value="14:30"/>
+</div>
+</div>
+</div>
+<!-- Security & Privacy Reassurance Notice -->
+<div class="bg-surface-container-high rounded-xl p-space-md flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined !text-[20px]">shield</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-bold">Contato Protegido RePaw</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+          Seu telefone pessoal não fica visível publicamente. Todas as mensagens são intermediadas pelo chat seguro contra golpes de resgate.
+        </p>
+</div>
+</div>
+<!-- Primary CTA Floating / Wide -->
+<div class="pt-space-xs">
+<button class="w-full py-4 px-6 rounded-full bg-secondary-container text-on-secondary font-label-lg text-label-lg font-bold shadow-lg shadow-secondary/20 hover:brightness-105 active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="button">
+<span>Continuar para Revisão e Publicar</span>
+<span class="material-symbols-outlined !text-[22px]">arrow_forward</span>
+</button>
+<p class="text-center font-body-sm text-body-sm text-on-surface-variant mt-2">
+        Sem custos. Nossa comunidade voluntária será notificada imediatamente.
+      </p>
+</div>
+</div>
+</div>
+<script>
+  function selectType(type) {
+    const cardLost = document.getElementById('optionLost');
+    const cardFound = document.getElementById('optionFound');
+    const checkLost = document.getElementById('checkLost');
+    const checkFound = document.getElementById('checkFound');
+
+    if (type === 'lost') {
+      cardLost.className = 'cursor-pointer relative rounded-xl p-space-md transition-all duration-200 bg-surface-container-lowest shadow-md ring-2 ring-primary';
+      checkLost.className = 'w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0';
+      
+      cardFound.className = 'cursor-pointer relative rounded-xl p-space-md transition-all duration-200 bg-surface-container-lowest shadow-sm opacity-90';
+      checkFound.className = 'hidden';
+    } else {
+      cardFound.className = 'cursor-pointer relative rounded-xl p-space-md transition-all duration-200 bg-surface-container-lowest shadow-md ring-2 ring-primary';
+      checkFound.className = 'w-6 h-6 rounded-full bg-primary text-on-primary flex items-center justify-center shrink-0';
+      
+      cardLost.className = 'cursor-pointer relative rounded-xl p-space-md transition-all duration-200 bg-surface-container-lowest shadow-sm opacity-90';
+      checkLost.className = 'hidden';
+    }
+  }
+
+  function selectSpecies(selectedBtn) {
+    document.querySelectorAll('.species-btn').forEach(btn => {
+      btn.className = 'species-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold transition-transform active:scale-95';
+    });
+    selectedBtn.className = 'species-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm transition-transform active:scale-95';
+  }
+
+  function selectSize(selectedBtn) {
+    document.querySelectorAll('.size-btn').forEach(btn => {
+      btn.className = 'size-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-surface-container-low text-on-surface text-center transition-all';
+      const spans = btn.querySelectorAll('span');
+      if (spans.length >= 2) {
+        spans[1].className = 'font-body-sm text-body-sm text-on-surface-variant';
+      }
+    });
+    selectedBtn.className = 'size-btn flex flex-col items-center justify-center py-2 px-1 rounded-xl bg-primary text-on-primary text-center shadow-sm transition-all';
+    const spans = selectedBtn.querySelectorAll('span');
+    if (spans.length >= 2) {
+      spans[1].className = 'font-body-sm text-body-sm text-on-primary-container';
+    }
+  }
+
+  function selectGender(selectedBtn) {
+    document.querySelectorAll('.gender-btn').forEach(btn => {
+      btn.className = 'gender-btn py-2 rounded-full bg-surface-container-low text-on-surface font-label-md text-label-md font-semibold';
+    });
+    selectedBtn.className = 'gender-btn py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-bold shadow-sm';
+  }
+
+  function fillCurrentLocation() {
+    const input = document.getElementById('locationInput');
+    input.value = "Localização Atual (Rua Harmonia, Vila Madalena - SP)";
+    input.classList.add('bg-surface-container-highest');
+    setTimeout(() => {
+      input.classList.remove('bg-surface-container-highest');
+    }, 400);
+  }
+</script></main></body></html>
